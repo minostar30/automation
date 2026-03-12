@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>도미노피자 재고·발주 자동화</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>🍕 도미노피자 재고·발주 자동화</h1>
+      <p class="store-name" id="storeName">-</p>
+    </header>
+
+    <main class="main">
+      <!-- 요약 카드 -->
+      <section class="summary-cards" id="summaryCards">
+        <div class="card summary-total">
+          <span class="card-label">총 품목 수</span>
+          <span class="card-value" id="totalItems">0</span>
+        </div>
+        <div class="card summary-shortage">
+          <span class="card-label">발주 필요 품목</span>
+          <span class="card-value" id="shortageItems">0</span>
+        </div>
+        <div class="card summary-order">
+          <span class="card-label">전체 권장 발주 수량</span>
+          <span class="card-value" id="totalOrderQty">0</span>
+        </div>
+        <div class="card summary-status">
+          <span class="card-label">오늘 상태</span>
+          <span class="card-value status-badge" id="statusBadge">-</span>
+        </div>
+      </section>
+
+      <!-- 재고 현황 테이블 -->
+      <section class="section">
+        <h2>📋 재고 현황</h2>
+        <div class="table-wrap">
+          <table class="inventory-table">
+            <thead>
+              <tr>
+                <th>품목코드</th>
+                <th>재료명</th>
+                <th>규격</th>
+                <th>단위</th>
+                <th>현재재고</th>
+                <th>안전재고</th>
+                <th>MOQ</th>
+                <th>거래처</th>
+                <th>부족수량</th>
+                <th>발주권장</th>
+                <th>상태</th>
+                <th>알림메시지</th>
+              </tr>
+            </thead>
+            <tbody id="inventoryBody">
+              <!-- JS로 렌더 -->
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 거래처별 발주 현황 -->
+      <section class="section">
+        <h2>📧 거래처별 발주 필요 현황</h2>
+        <p class="section-desc">부족 품목이 있는 거래처 담당자에게 이메일로 발주 요청할 수 있습니다.</p>
+        <div class="supplier-cards" id="supplierCards">
+          <!-- JS로 렌더 -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>도미노피자 재고·발주 자동화 시스템</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

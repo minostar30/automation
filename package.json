@@ -1,0 +1,9 @@
+{
+  "name": "domino-inventory-order",
+  "version": "1.0.0",
+  "description": "도미노피자 재고·발주 자동화",
+  "private": true,
+  "dependencies": {
+    "nodemailer": "^6.9.8"
+  }
+}

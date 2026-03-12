@@ -1,0 +1,135 @@
+{
+  "storeName": "강남점",
+  "suppliers": [
+    {
+      "name": "도미노푸드서플라이",
+      "manager": "박지훈",
+      "email": "minostar@gmail.com",
+      "leadTimeDays": 2,
+      "category": "도우/소스/치즈"
+    },
+    {
+      "name": "프레시미트코리아",
+      "manager": "김현우",
+      "email": "minostar@gmail.com",
+      "leadTimeDays": 3,
+      "category": "페퍼로니/베이컨"
+    },
+    {
+      "name": "그린베지유통",
+      "manager": "이수진",
+      "email": "minostar@gmail.com",
+      "leadTimeDays": 1,
+      "category": "양파/피망/버섯"
+    },
+    {
+      "name": "토핑솔루션",
+      "manager": "정민아",
+      "email": "minostar@gmail.com",
+      "leadTimeDays": 2,
+      "category": "올리브/콘"
+    }
+  ],
+  "inventory": [
+    {
+      "code": "ING001",
+      "name": "도우볼",
+      "spec": "220g",
+      "unit": "개",
+      "currentStock": 120,
+      "safetyStock": 180,
+      "moq": 100,
+      "supplier": "도미노푸드서플라이"
+    },
+    {
+      "code": "ING002",
+      "name": "토마토소스",
+      "spec": "3kg",
+      "unit": "팩",
+      "currentStock": 32,
+      "safetyStock": 20,
+      "moq": 10,
+      "supplier": "도미노푸드서플라이"
+    },
+    {
+      "code": "ING003",
+      "name": "모짜렐라치즈",
+      "spec": "2kg",
+      "unit": "봉",
+      "currentStock": 12,
+      "safetyStock": 18,
+      "moq": 10,
+      "supplier": "도미노푸드서플라이"
+    },
+    {
+      "code": "ING004",
+      "name": "페퍼로니",
+      "spec": "1kg",
+      "unit": "봉",
+      "currentStock": 15,
+      "safetyStock": 12,
+      "moq": 8,
+      "supplier": "프레시미트코리아"
+    },
+    {
+      "code": "ING005",
+      "name": "베이컨",
+      "spec": "1kg",
+      "unit": "팩",
+      "currentStock": 6,
+      "safetyStock": 10,
+      "moq": 10,
+      "supplier": "프레시미트코리아"
+    },
+    {
+      "code": "ING006",
+      "name": "양파",
+      "spec": "5kg",
+      "unit": "봉",
+      "currentStock": 14,
+      "safetyStock": 12,
+      "moq": 6,
+      "supplier": "그린베지유통"
+    },
+    {
+      "code": "ING007",
+      "name": "피망",
+      "spec": "2.5kg",
+      "unit": "봉",
+      "currentStock": 5,
+      "safetyStock": 8,
+      "moq": 5,
+      "supplier": "그린베지유통"
+    },
+    {
+      "code": "ING008",
+      "name": "양송이버섯",
+      "spec": "2.5kg",
+      "unit": "캔",
+      "currentStock": 3,
+      "safetyStock": 6,
+      "moq": 6,
+      "supplier": "그린베지유통"
+    },
+    {
+      "code": "ING009",
+      "name": "블랙올리브",
+      "spec": "2.5kg",
+      "unit": "캔",
+      "currentStock": 9,
+      "safetyStock": 8,
+      "moq": 4,
+      "supplier": "토핑솔루션"
+    },
+    {
+      "code": "ING010",
+      "name": "스위트콘",
+      "spec": "2.5kg",
+      "unit": "캔",
+      "currentStock": 4,
+      "safetyStock": 5,
+      "moq": 6,
+      "supplier": "토핑솔루션"
+    }
+  ]
+}
