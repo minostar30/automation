@@ -39,9 +39,15 @@
 
       <!-- 재고 현황 테이블 -->
       <section class="section">
-        <h2>📋 재고 현황</h2>
+        <div class="section-header">
+          <h2>📋 재고 현황</h2>
+          <div class="section-actions">
+            <button type="button" class="btn-primary" id="btnAdd">+ 재고 추가</button>
+            <button type="button" class="btn-secondary" id="btnReset">초기 데이터로 되돌리기</button>
+          </div>
+        </div>
         <div class="table-wrap">
-          <table class="inventory-table">
+          <table class="inventory-table" id="inventoryTable">
             <thead>
               <tr>
                 <th>품목코드</th>
@@ -56,6 +62,7 @@
                 <th>발주권장</th>
                 <th>상태</th>
                 <th>알림메시지</th>
+                <th class="th-actions">관리</th>
               </tr>
             </thead>
             <tbody id="inventoryBody">
@@ -78,6 +85,70 @@
     <footer class="footer">
       <p>도미노피자 재고·발주 자동화 시스템</p>
     </footer>
+  </div>
+
+  <!-- 재고 추가/수정 모달 -->
+  <div class="modal-overlay" id="inventoryModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="modalTitle">재고 추가</h3>
+        <button type="button" class="btn-close" id="btnModalClose" aria-label="닫기">&times;</button>
+      </div>
+      <form class="modal-form" id="inventoryForm">
+        <input type="hidden" id="editIndex" name="editIndex" value="-1">
+        <div class="form-row">
+          <label for="code">품목코드</label>
+          <input type="text" id="code" name="code" required placeholder="예: ING011">
+        </div>
+        <div class="form-row">
+          <label for="name">재료명</label>
+          <input type="text" id="name" name="name" required placeholder="예: 불고기">
+        </div>
+        <div class="form-row">
+          <label for="spec">규격</label>
+          <input type="text" id="spec" name="spec" placeholder="예: 1kg">
+        </div>
+        <div class="form-row">
+          <label for="unit">단위</label>
+          <input type="text" id="unit" name="unit" required placeholder="예: 개, 봉, 팩">
+        </div>
+        <div class="form-row">
+          <label for="currentStock">현재재고</label>
+          <input type="number" id="currentStock" name="currentStock" min="0" required placeholder="0">
+        </div>
+        <div class="form-row">
+          <label for="safetyStock">안전재고</label>
+          <input type="number" id="safetyStock" name="safetyStock" min="0" required placeholder="0">
+        </div>
+        <div class="form-row">
+          <label for="moq">MOQ (최소 발주 수량)</label>
+          <input type="number" id="moq" name="moq" min="0" required placeholder="0">
+        </div>
+        <div class="form-row">
+          <label for="supplier">거래처</label>
+          <select id="supplier" name="supplier" required></select>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" id="btnModalCancel">취소</button>
+          <button type="submit" class="btn-primary">저장</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 삭제 확인 모달 -->
+  <div class="modal-overlay" id="deleteModal">
+    <div class="modal modal-sm">
+      <div class="modal-header">
+        <h3>삭제 확인</h3>
+        <button type="button" class="btn-close" id="btnDeleteClose">&times;</button>
+      </div>
+      <p class="modal-body">정말 이 재고 항목을 삭제하시겠습니까?</p>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="btnDeleteCancel">취소</button>
+        <button type="button" class="btn-danger" id="btnDeleteConfirm">삭제</button>
+      </div>
+    </div>
   </div>
 
   <script src="app.js"></script>
